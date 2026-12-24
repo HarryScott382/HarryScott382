@@ -1,16 +1,32 @@
-## Hi there 👋
+# Greetings, I'm HarryScott382
 
-<!--
-**HarryScott382/HarryScott382** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creative coder who big on history
 
-Here are some ideas to get you started:
+**Tech I use:** `TypeScript & Next.js` · `R` · `Haskell` · `C#` · `JavaScript & React` · `Bash`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About me
+
+- 🔭 Currently building a game prototype
+- 🎯 Interested in type systems and automation
+- 🌱 Learning Serbian and Vietnamese
+- 📍 Based in Guangzhou
+
+### Languages
+
+- Native Dutch, fluent Malay
+
+### Interests
+
+- type systems
+- automation
+
+### When I'm not coding
+
+- Enjoys fantasy books and violin
+- Happiest with a coffee and a blank page
+
+### Currently
+
+- 🔨 Building a tool that scratches my own itch
+- 📚 Learning C and Dart
+- 🧪 Exploring clean code
